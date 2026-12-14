@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7443959410955126217
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7443959410955126215}
+  - component: {fileID: 7443959410955126216}
+  m_Layer: 0
+  m_Name: Lava Lamp Baker
+  m_TagString: Untagged
+  m_Icon: {fileID: -1412012063857583412, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7443959410955126215
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7443959410955126217}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7443959410955126216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7443959410955126217}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8acb51156a8940778c4e4e34a6f0f53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mPixelSize: 0.02
+  mPadding: 0.04
+  mShrinkWrapRadius: 0
+  mTargetObject: {fileID: 0}
+  mTargetRendererInfos: []
+  mWeldMeshShader: {fileID: 4800000, guid: d8bc22755f58411286a6a7d437b0cbe6, type: 3}
+  mDistanceFieldGenerationShader: {fileID: 7200000, guid: f620e4a841ff49f2a1d34693636f86c1, type: 3}
+  mUnsignedToSignedConversionShader: {fileID: 7200000, guid: 36d265bc92624063947fbf0e1c654ad1, type: 3}
+  mExpandDistanceFieldShader: {fileID: 7200000, guid: 80bbc05148ab4198ad5cc1aa91026ecf, type: 3}
+  mCopyDistanceFieldSliceShader: {fileID: 7200000, guid: 37293634ee264cf99d30d73ffacb44fd, type: 3}
+  mMeshVisualizationShader: {fileID: 4800000, guid: 2b418b7af27642d99a86fb0a6ade7ce0, type: 3}
+  _SdfVisualizationShader: {fileID: 4800000, guid: 9f562b9122a4470f81b4e4f974e54276, type: 3}

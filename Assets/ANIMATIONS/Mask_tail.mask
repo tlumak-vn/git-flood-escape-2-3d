@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mask_tail
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Armature
+    m_Weight: 1
+  - m_Path: Armature/Hips
+    m_Weight: 0
+  - m_Path: Armature/Hips/Butt_Controller
+    m_Weight: 0
+  - m_Path: Armature/Hips/Butt_Controller/butt_left
+    m_Weight: 1
+  - m_Path: Armature/Hips/Butt_Controller/butt_left/butt_left_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Butt_Controller/butt_right
+    m_Weight: 1
+  - m_Path: Armature/Hips/Butt_Controller/butt_right/butt_right_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg
+    m_Weight: 0
+  - m_Path: Armature/Hips/Left_leg/Left_knee
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller/<NoIK>toe_1.L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller/<NoIK>toe_1.L/<NoIK>toe_1.L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller/<NoIK>toe_2.L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller/<NoIK>toe_2.L/<NoIK>toe_2.L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller/<NoIK>toe_3.L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Left_leg/Left_knee/Left_ankle/Left_Toe_Controller/<NoIK>toe_3.L/<NoIK>toe_3.L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg
+    m_Weight: 0
+  - m_Path: Armature/Hips/Right_leg/Right_knee
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller/<NoIK>toe_1.R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller/<NoIK>toe_1.R/<NoIK>toe_1.R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller/<NoIK>toe_2.R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller/<NoIK>toe_2.R/<NoIK>toe_2.R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller/<NoIK>toe_3.R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Right_leg/Right_knee/Right_ankle/Right_Toe_Controller/<NoIK>toe_3.R/<NoIK>toe_3.R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine
+    m_Weight: 0
+  - m_Path: Armature/Hips/Spine/Chest
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Breast L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Breast L/Breast L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Breast R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Breast R/Breast R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/IndexFinger1_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/IndexFinger1_L/IndexFinger2_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/IndexFinger1_L/IndexFinger2_L/IndexFinger3_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/IndexFinger1_L/IndexFinger2_L/IndexFinger3_L/IndexFinger3_L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/MiddleFinger1_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/MiddleFinger1_L/MiddleFinger2_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/MiddleFinger1_L/MiddleFinger2_L/MiddleFinger3_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/MiddleFinger1_L/MiddleFinger2_L/MiddleFinger3_L/MiddleFinger3_L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/RingFinger1_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/RingFinger1_L/RingFinger2_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/RingFinger1_L/RingFinger2_L/RingFinger3_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/RingFinger1_L/RingFinger2_L/RingFinger3_L/RingFinger3_L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/Thumb0_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/Thumb0_L/Thumb1_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/Thumb0_L/Thumb1_L/Thumb2_L
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Left_shoulder/Left_arm/Left_elbow/Left_wrist/Thumb0_L/Thumb1_L/Thumb2_L/Thumb2_L_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Jaw
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Jaw/Jaw_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Left_ear
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Left_ear/Left_ear_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Left_eye
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Left_eye/Left_eye_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Left_eyelid
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Left_eyelid/Left_eyelid_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Right_ear
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Right_ear/Right_ear_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Right_eye
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Right_eye/Right_eye_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Right_eyelid
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Right_eyelid/Right_eyelid_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Left_Back_Tuft
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Left_Back_Tuft/Left_Back_Tuft_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Left_Head_Tuft
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Left_Head_Tuft/Left_Head_Tuft_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Right_Back_Tuft
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Right_Back_Tuft/Right_Back_Tuft_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Right_Head_Tuft
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/Tuft_Controller/Right_Head_Tuft/Right_Head_Tuft_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/IndexFinger1_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/IndexFinger1_R/IndexFinger2_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/IndexFinger1_R/IndexFinger2_R/IndexFinger3_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/IndexFinger1_R/IndexFinger2_R/IndexFinger3_R/IndexFinger3_R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/MiddleFinger1_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/MiddleFinger1_R/MiddleFinger2_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/MiddleFinger1_R/MiddleFinger2_R/MiddleFinger3_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/MiddleFinger1_R/MiddleFinger2_R/MiddleFinger3_R/MiddleFinger3_R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/RingFinger1_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/RingFinger1_R/RingFinger2_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/RingFinger1_R/RingFinger2_R/RingFinger3_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/RingFinger1_R/RingFinger2_R/RingFinger3_R/RingFinger3_R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/Thumb0_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/Thumb0_R/Thumb1_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/Thumb0_R/Thumb1_R/Thumb2_R
+    m_Weight: 1
+  - m_Path: Armature/Hips/Spine/Chest/Right_shoulder/Right_arm/Right_elbow/Right_wrist/Thumb0_R/Thumb1_R/Thumb2_R/Thumb2_R_end
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04/tail05
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04/tail05/tail06
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04/tail05/tail06/tail07
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04/tail05/tail06/tail07/tail08
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04/tail05/tail06/tail07/tail08/tail09
+    m_Weight: 1
+  - m_Path: Armature/Hips/tail00/tail01/tail02/tail03/tail04/tail05/tail06/tail07/tail08/tail09/tail09_end
+    m_Weight: 1
+  - m_Path: Body
+    m_Weight: 0
